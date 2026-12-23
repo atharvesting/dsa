@@ -1,11 +1,11 @@
 /*
 @METADATA
-Date:
-Problem:
-Link:
+Date: 2026-12-22
+Problem: 2304A - Tired Knights
+Link: https://codeforces.com/contest/2304/problem/A
 Source: CF
-Pattern:
-Type: CP-31/Solve/Contest
+Pattern: Greedy, Implementation
+Type: Contest
 */
 #pragma once
 #include <bits/stdc++.h>

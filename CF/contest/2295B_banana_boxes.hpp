@@ -1,14 +1,15 @@
 /*
 @METADATA
-Date: 2026-12-05
-Problem: 2294B - Koshary II
-Link: https://codeforces.com/contest/2294/problem/B
+Date: 2026-12-11
+Problem: 2295B - Banana Boxes
+Link: https://codeforces.com/contest/2295/problem/B
 Source: CF
-Pattern: Constructive Algorithms, Math
-Type:
+Pattern: Implementation, Math, Sortings
+Type: Contest
 */
 #pragma once
 #include <bits/stdc++.h>
+#include <unordered_map>
 
 #define all(x) x.begin(), x.end()
 
@@ -22,22 +23,21 @@ inline ll nxt() {
 }
 
 inline void solve() {
-    int x{0}, tmp{0}, min{INT_MAX};
+    ll x{0}, tmp{0};
     x = nxt();
-
+    vector<ll> v(x + 1);
+    
     for (int i = 0; i < x; i++) {
         tmp = nxt();
-
-        if (((tmp - 2) % 3) != 0 && min > tmp) {
-            min = tmp;
-        }
+        v[tmp] = i;
     }
-    if (min == INT_MAX) {
-        cout << -1 << "\n";
+    ll a{0}, b{0}, distance{0};
+    for (ll i = x; i > 0; i--) {
+        b = v[i];
+        distance += abs(a - b);
+        a = b;
     }
-    else {
-        cout << min << "\n";
-    }
+    cout << distance << "\n";
 }
 
 inline void solution() {

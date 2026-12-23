@@ -1,11 +1,11 @@
 /*
 @METADATA
-Date:
-Problem:
-Link:
+Date: 2026-12-22
+Problem: 2304B - The Last Piece
+Link: https://codeforces.com/contest/2304/problem/B
 Source: CF
-Pattern:
-Type: CP-31/Solve/Contest
+Pattern: Greedy, Math, Strings
+Type: Contest
 */
 #pragma once
 #include <bits/stdc++.h>

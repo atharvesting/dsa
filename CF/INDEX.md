@@ -44,7 +44,7 @@ Generated from each file's `@METADATA` block. `—` means the field is missing.
 | [1883B - Chemistry](https://codeforces.com/problemset/problem/1883/B) | CP-31 | Strings | 2026-11-11 | [1883B_chemistry.hpp](cp-31/900/1883B_chemistry.hpp) |
 | [1904A - Forked!](https://codeforces.com/problemset/problem/1904/A) | CP-31 | Brute Force, Implementation | 2026-11-09 | [1904A_forked.hpp](cp-31/900/1904A_forked.hpp) |
 
-## Contest (14)
+## Contest (13)
 
 | Problem | Type | Pattern | Date | File |
 |---|---|---|---|---|
@@ -56,12 +56,11 @@ Generated from each file's `@METADATA` block. `—` means the field is missing.
 | [2290B - Stubborn Pen](https://codeforces.com/contest/2290/problem/B) | Contest | Implementation, Strings | 2026-11-12 | [2290B_stubborn_pen.hpp](contest/2290B_stubborn_pen.hpp) |
 | [2294A - Domino String](https://codeforces.com/contest/2294/problem/A) | Contest | Greedy | 2026-12-05 | [2294A_domino_string.hpp](contest/2294A_domino_string.hpp) |
 | [2294B - Koshary II](https://codeforces.com/contest/2294/problem/B) | Contest | Constructive Algorithms, Math | 2026-12-05 | [2294B_koshary_II.hpp](contest/2294B_koshary_II.hpp) |
-| [2294B - Koshary II](https://codeforces.com/contest/2294/problem/B) | — | Constructive Algorithms, Math | 2026-12-05 | [2295A.hpp](contest/2295A.hpp) |
-| [2294B - Koshary II](https://codeforces.com/contest/2294/problem/B) | — | Constructive Algorithms, Math | 2026-12-05 | [2295B.hpp](contest/2295B.hpp) |
-| 2295C | — | — | — | [2295C.hpp](contest/2295C.hpp) |
-| 2304A | CP-31/Solve/Contest | — | — | [2304A.hpp](contest/2304A.hpp) |
-| 2304B | CP-31/Solve/Contest | — | — | [2304B.hpp](contest/2304B.hpp) |
-| 2304C | CP-31/Solve/Contest | — | — | [2304C.hpp](contest/2304C.hpp) |
+| [2295A - Keys and Lockers](https://codeforces.com/contest/2295/problem/A) | Contest | Implementation, Math | 2026-12-11 | [2295A_keys_and_lockers.hpp](contest/2295A_keys_and_lockers.hpp) |
+| [2295B - Banana Boxes](https://codeforces.com/contest/2295/problem/B) | Contest | Implementation, Math, Sortings | 2026-12-11 | [2295B_banana_boxes.hpp](contest/2295B_banana_boxes.hpp) |
+| [2304A - Tired Knights](https://codeforces.com/contest/2304/problem/A) | Contest | Greedy, Implementation | 2026-12-22 | [2304A_tired_knights.hpp](contest/2304A_tired_knights.hpp) |
+| [2304B - The Last Piece](https://codeforces.com/contest/2304/problem/B) | Contest | Greedy, Math, Strings | 2026-12-22 | [2304B_the_last_piece.hpp](contest/2304B_the_last_piece.hpp) |
+| [2304C - Minimum Difference](https://codeforces.com/contest/2304/problem/C) | Contest | Constructive Algorithms, Math | 2026-12-23 | [2304C_minimum_difference.hpp](contest/2304C_minimum_difference.hpp) |
 
 ## Solve (5)
 
@@ -73,7 +72,7 @@ Generated from each file's `@METADATA` block. `—` means the field is missing.
 | [231A - Team](https://codeforces.com/problemset/problem/231/A) | Solve | Greedy, Brute Force | 2026-10-10 | [231A_team.hpp](solve/231A_team.hpp) |
 | [282A - Bit++](https://codeforces.com/problemset/problem/282/A) | Solve | Implementation | 2026-10-10 | [282A_bpp.hpp](solve/282A_bpp.hpp) |
 
-## Reattempt (9)
+## Reattempt (10)
 
 | Problem | Type | Pattern | Date | File |
 |---|---|---|---|---|
@@ -85,4 +84,5 @@ Generated from each file's `@METADATA` block. `—` means the field is missing.
 | [2276C - Subarrays](https://codeforces.com/contest/2276/problem/C) | Contest | Math, Number Theory | 2026-10-14 | [2276C_subarrays.hpp](reattempt/2276C_subarrays.hpp) |
 | 2287A | CP-31/Solve/Contest | — | — | [2287A.hpp](reattempt/2287A.hpp) |
 | 2290C_books_on_a_shelf | CP-31/Solve/Contest | — | — | [2290C_books_on_a_shelf.hpp](reattempt/2290C_books_on_a_shelf.hpp) |
+| 2295C | — | — | — | [2295C.hpp](reattempt/2295C.hpp) |
 | C1130A | Contest | Greedy, Strings | 2026-11-01 | [C1130A.hpp](reattempt/C1130A.hpp) |

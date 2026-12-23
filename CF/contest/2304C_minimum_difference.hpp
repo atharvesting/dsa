@@ -1,11 +1,11 @@
 /*
 @METADATA
-Date:
-Problem:
-Link:
+Date: 2026-12-23
+Problem: 2304C - Minimum Difference
+Link: https://codeforces.com/contest/2304/problem/C
 Source: CF
-Pattern:
-Type: CP-31/Solve/Contest
+Pattern: Constructive Algorithms, Math
+Type: Contest
 */
 #pragma once
 #include <bits/stdc++.h>
