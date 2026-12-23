@@ -7,7 +7,7 @@ Competitive programming solutions (Codeforces, LeetCode) and C implementations o
 - `CF/` — Codeforces solutions (C++17 headers exposing `void solution()`).
   - `CF/cp-31/800/`, `CF/cp-31/900/` — CP-31 sheet problems.
   - `CF/contest/` — Contest problems.
-  - `CF/solve/` — Standalone practice problems.
+  - `CF/practice/` — Standalone practice problems outside CP-31.
   - `CF/reattempt/` — Incomplete or unsolved problems to revisit.
   - `CF/INDEX.md` — Auto-generated problem index.
   - `CF/gen_index.py` — Regenerates `CF/INDEX.md` and the CF summary below from `@METADATA` blocks.
@@ -23,16 +23,16 @@ Competitive programming solutions (Codeforces, LeetCode) and C implementations o
 <!-- CF_STATS:START -->
 | Section | Count |
 |---|---|
-| CP-31 / 800 | 28 |
 | CP-31 / 900 | 4 |
+| CP-31 / 800 | 28 |
 | Contest | 13 |
-| Solve | 5 |
+| Practice | 5 |
 | Reattempt | 10 |
 | **Total (solved)** | **50** |
 | **Reattempt** | **10** |
 <!-- CF_STATS:END -->
 
-Full table with links, types, patterns, and dates: [CF/INDEX.md](CF/INDEX.md).
+Full table with links, patterns, and dates: [CF/INDEX.md](CF/INDEX.md).
 
 ### Metadata & Naming Convention
 
@@ -46,7 +46,7 @@ Problem: <id> - <Title>
 Link: https://codeforces.com/contest/<contest_id>/problem/<index>
 Source: CF
 Pattern: <Tag 1>, <Tag 2>
-Type: <CP-31|Contest|Solve>
+Type: <CP-31|Contest|Practice>
 */
 ```
 

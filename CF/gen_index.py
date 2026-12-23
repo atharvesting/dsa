@@ -6,14 +6,14 @@ from pathlib import Path
 
 CF = Path(__file__).resolve().parent
 FIELDS = ("Date", "Problem", "Link", "Source", "Pattern", "Type")
-SECTIONS = ("cp-31", "contest", "solve", "reattempt")
+SECTIONS = ("cp-31", "contest", "practice", "reattempt")
 NAMES = {
     "cp-31": "CP-31",
     "contest": "Contest",
-    "solve": "Solve",
+    "practice": "Practice",
     "reattempt": "Reattempt",
 }
-ORDER = {"cp-31": 0, "contest": 1, "solve": 2, "reattempt": 3}
+ORDER = {"cp-31": 0, "contest": 1, "practice": 2, "reattempt": 3}
 
 
 def read_meta(path: Path) -> dict[str, str]:
@@ -31,6 +31,14 @@ def natural_key(value: str):
 
 
 def path_key(path: Path):
+    if path.parts and path.parts[0] == "cp-31":
+        return (
+            (ORDER["cp-31"], (0, "cp-31")),
+            *(
+                (10, (0, -int(part)) if part.isdigit() else (1, natural_key(part)))
+                for part in path.parts[1:]
+            ),
+        )
     return tuple((ORDER.get(part, 10), natural_key(part)) for part in path.parts)
 
 
@@ -73,11 +81,16 @@ def update_readme(counts: list[tuple[str, int]], total_solved: int, total_reatte
     print("[index] updated README.md")
 
 
+def format_date(value: str) -> str:
+    match = re.fullmatch(r"(\d{4})-(\d{2})-(\d{2})", value)
+    if match:
+        return f"{match.group(3)}-{match.group(2)}-{match.group(1)}"
+    return value
+
+
 def main() -> None:
     lines = [
         "# CF Problem Index",
-        "",
-        "Generated from each file's `@METADATA` block. `—` means the field is missing.",
         "",
     ]
     counts: list[tuple[str, int]] = []
@@ -103,8 +116,8 @@ def main() -> None:
                 total_solved += len(files)
             lines.append(f"## {title} ({len(files)})")
             lines.append("")
-            lines.append("| Problem | Type | Pattern | Date | File |")
-            lines.append("|---|---|---|---|---|")
+            lines.append("| Problem | Pattern | Date | Solution File |")
+            lines.append("|---|---|---|---|")
             for path in files:
                 meta = read_meta(path)
                 problem = meta["Problem"] or path.stem
@@ -112,9 +125,8 @@ def main() -> None:
                     problem = f"[{problem}]({meta['Link']})"
                 row = [
                     problem,
-                    meta["Type"] or "—",
                     meta["Pattern"] or "—",
-                    meta["Date"] or "—",
+                    format_date(meta["Date"]) if meta["Date"] else "—",
                     f"[{path.name}]({relative.as_posix()}/{path.name})",
                 ]
                 lines.append("| " + " | ".join(row) + " |")
