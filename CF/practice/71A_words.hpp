@@ -5,7 +5,7 @@ Problem: 71A - Way Too Long Words
 Link: https://codeforces.com/problemset/problem/71/A
 Source: CF
 Pattern: Strings
-Type: Solve
+Type: Practice
 */
 #pragma once
 // 71A - Way Too Long Words - https://codeforces.com/problemset/problem/71/A

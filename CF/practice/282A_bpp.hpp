@@ -5,7 +5,7 @@ Problem: 282A - Bit++
 Link: https://codeforces.com/problemset/problem/282/A
 Source: CF
 Pattern: Implementation
-Type: Solve
+Type: Practice
 
 @JOURNEY
 

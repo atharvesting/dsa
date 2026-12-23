@@ -5,7 +5,7 @@ Problem:
 Link:
 Source: CF
 Pattern:
-Type: CP-31/Solve/Contest
+Type: CP-31/Practice/Contest
 */
 #pragma once
 #include <bits/stdc++.h>

@@ -5,7 +5,7 @@ Problem: 4A - Watermelon
 Link: https://codeforces.com/problemset/problem/4/A
 Source: CF
 Pattern: Brute Force, Math
-Type: Solve
+Type: Practice
 */
 #pragma once
 // 4A - Watermelon

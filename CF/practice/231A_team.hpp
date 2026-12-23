@@ -5,7 +5,7 @@ Problem: 231A - Team
 Link: https://codeforces.com/problemset/problem/231/A
 Source: CF
 Pattern: Greedy, Brute Force
-Type: Solve
+Type: Practice
 */
 #pragma once
 

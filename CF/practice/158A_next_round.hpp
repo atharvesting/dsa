@@ -5,7 +5,7 @@ Problem: 158A - Next Round
 Link: https://codeforces.com/problemset/problem/158/A
 Source: CF
 Pattern: Implementation
-Type: Solve
+Type: Practice
 
 @JOURNEY
 
