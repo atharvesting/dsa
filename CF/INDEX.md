@@ -35,18 +35,16 @@ Generated from each file's `@METADATA` block. `—` means the field is missing.
 | [1901A - Line Trip](https://codeforces.com/problemset/problem/1901/A) | CP-31 | Greedy, Math | 2026-10-12 | [1901A_line_trip.hpp](cp-31/800/1901A_line_trip.hpp) |
 | [1903A - Halloumi Boxes](https://codeforces.com/problemset/problem/1903/A) | CP-31 | Brute Force, Greedy | 2026-10-11 | [1903A_halloumi_boxes.hpp](cp-31/800/1903A_halloumi_boxes.hpp) |
 
-## CP-31 / 900 (6)
+## CP-31 / 900 (4)
 
 | Problem | Type | Pattern | Date | File |
 |---|---|---|---|---|
-| 1855B_longest_divisors_interval | CP-31/Solve/Contest | — | — | [1855B_longest_divisors_interval.hpp](cp-31/900/1855B_longest_divisors_interval.hpp) |
-| 1869A_make_it_zero | CP-31/Solve/Contest | — | — | [1869A_make_it_zero.hpp](cp-31/900/1869A_make_it_zero.hpp) |
 | [1875A - Jellyfish and Undertale](https://codeforces.com/problemset/problem/1875/A) | CP-31 | Greedy, Brute Force | 2026-11-12 | [1875A_jellyfish_and_undertale.hpp](cp-31/900/1875A_jellyfish_and_undertale.hpp) |
 | [1878C - Vasilije in Cacak](https://codeforces.com/problemset/problem/1878/C) | CP-31 | Math | 2026-11-11 | [1878C_vasilije_in_cacak.hpp](cp-31/900/1878C_vasilije_in_cacak.hpp) |
 | [1883B - Chemistry](https://codeforces.com/problemset/problem/1883/B) | CP-31 | Strings | 2026-11-11 | [1883B_chemistry.hpp](cp-31/900/1883B_chemistry.hpp) |
 | [1904A - Forked!](https://codeforces.com/problemset/problem/1904/A) | CP-31 | Brute Force, Implementation | 2026-11-09 | [1904A_forked.hpp](cp-31/900/1904A_forked.hpp) |
 
-## Contest (11)
+## Contest (14)
 
 | Problem | Type | Pattern | Date | File |
 |---|---|---|---|---|
@@ -54,13 +52,16 @@ Generated from each file's `@METADATA` block. `—` means the field is missing.
 | [2276A - Perfect Sandwiches](https://codeforces.com/contest/2276/problem/A) | Contest | Greedy, Math | 2026-10-14 | [2276A_perfect_sandwiches.hpp](contest/2276A_perfect_sandwiches.hpp) |
 | [2283A - Numbers on the Board](https://codeforces.com/problemset/problem/2283/A) | Contest | Greedy, Math, Two Pointers | 2026-11-04 | [2283A_numbers_on_the_board.hpp](contest/2283A_numbers_on_the_board.hpp) |
 | [2283B - Rhythmic String](https://codeforces.com/contest/2283/problem/B) | Contest | Brute Force, Number Theory | 2026-11-04 | [2283B_rhythmic_string.hpp](contest/2283B_rhythmic_string.hpp) |
-| 2287A | CP-31/Solve/Contest | — | — | [2287A.hpp](contest/2287A.hpp) |
-| 2287B | — | — | — | [2287B.hpp](contest/2287B.hpp) |
 | [2290A - Three Piles](https://codeforces.com/contest/2290/problem/A) | Contest | Implementation, Math | 2026-11-12 | [2290A_three_piles.hpp](contest/2290A_three_piles.hpp) |
 | [2290B - Stubborn Pen](https://codeforces.com/contest/2290/problem/B) | Contest | Implementation, Strings | 2026-11-12 | [2290B_stubborn_pen.hpp](contest/2290B_stubborn_pen.hpp) |
-| 2290C_books_on_a_shelf | CP-31/Solve/Contest | — | — | [2290C_books_on_a_shelf.hpp](contest/2290C_books_on_a_shelf.hpp) |
-| sol | CP-31/Solve/Contest | — | — | [sol.hpp](contest/sol.hpp) |
-| sol2 | CP-31/Solve/Contest | — | — | [sol2.hpp](contest/sol2.hpp) |
+| [2294A - Domino String](https://codeforces.com/contest/2294/problem/A) | Contest | Greedy | 2026-12-05 | [2294A_domino_string.hpp](contest/2294A_domino_string.hpp) |
+| [2294B - Koshary II](https://codeforces.com/contest/2294/problem/B) | Contest | Constructive Algorithms, Math | 2026-12-05 | [2294B_koshary_II.hpp](contest/2294B_koshary_II.hpp) |
+| [2294B - Koshary II](https://codeforces.com/contest/2294/problem/B) | — | Constructive Algorithms, Math | 2026-12-05 | [2295A.hpp](contest/2295A.hpp) |
+| [2294B - Koshary II](https://codeforces.com/contest/2294/problem/B) | — | Constructive Algorithms, Math | 2026-12-05 | [2295B.hpp](contest/2295B.hpp) |
+| 2295C | — | — | — | [2295C.hpp](contest/2295C.hpp) |
+| 2304A | CP-31/Solve/Contest | — | — | [2304A.hpp](contest/2304A.hpp) |
+| 2304B | CP-31/Solve/Contest | — | — | [2304B.hpp](contest/2304B.hpp) |
+| 2304C | CP-31/Solve/Contest | — | — | [2304C.hpp](contest/2304C.hpp) |
 
 ## Solve (5)
 
@@ -72,12 +73,16 @@ Generated from each file's `@METADATA` block. `—` means the field is missing.
 | [231A - Team](https://codeforces.com/problemset/problem/231/A) | Solve | Greedy, Brute Force | 2026-10-10 | [231A_team.hpp](solve/231A_team.hpp) |
 | [282A - Bit++](https://codeforces.com/problemset/problem/282/A) | Solve | Implementation | 2026-10-10 | [282A_bpp.hpp](solve/282A_bpp.hpp) |
 
-## Reattempt (5)
+## Reattempt (9)
 
 | Problem | Type | Pattern | Date | File |
 |---|---|---|---|---|
 | [1789A - Serval and Mocha's Array](https://codeforces.com/problemset/problem/1789/A) | CP-31 | Brute Force, Math, Number Theory | 2026-11-06 | [1789A_serval_and_mochas_array.hpp](reattempt/1789A_serval_and_mochas_array.hpp) |
 | [1845A - Forbidden Integer](https://codeforces.com/problemset/problem/1845/A) | CP-31 | Constructive Algorithms, Implementation, Math, Number Theory | 2026-10-25 | [1845A_forbidden_integer.hpp](reattempt/1845A_forbidden_integer.hpp) |
+| 1855B_longest_divisors_interval | CP-31/Solve/Contest | — | — | [1855B_longest_divisors_interval.hpp](reattempt/1855B_longest_divisors_interval.hpp) |
+| 1869A_make_it_zero | CP-31/Solve/Contest | — | — | [1869A_make_it_zero.hpp](reattempt/1869A_make_it_zero.hpp) |
 | [1890A - Doremy's Paint 3](https://codeforces.com/problemset/problem/1890/A) | CP-31 | Constructive Algorithms | 2026-10-18 | [1890A_doremys_paint_3.hpp](reattempt/1890A_doremys_paint_3.hpp) |
 | [2276C - Subarrays](https://codeforces.com/contest/2276/problem/C) | Contest | Math, Number Theory | 2026-10-14 | [2276C_subarrays.hpp](reattempt/2276C_subarrays.hpp) |
+| 2287A | CP-31/Solve/Contest | — | — | [2287A.hpp](reattempt/2287A.hpp) |
+| 2290C_books_on_a_shelf | CP-31/Solve/Contest | — | — | [2290C_books_on_a_shelf.hpp](reattempt/2290C_books_on_a_shelf.hpp) |
 | C1130A | Contest | Greedy, Strings | 2026-11-01 | [C1130A.hpp](reattempt/C1130A.hpp) |

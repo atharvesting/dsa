@@ -10,11 +10,20 @@ Type: CP-31/Solve/Contest
 #pragma once
 #include <bits/stdc++.h>
 
+#define all(x) x.begin(), x.end()
+
 using namespace std;
+using ll = long long int;
+
+inline ll nxt() {
+    ll x;
+    cin >> x;
+    return x;
+}
 
 inline void solve() {
-    int n{0};
-    cin >> n;
+    ll n{0};
+    n = nxt();
 }
 
 inline void solution() {
