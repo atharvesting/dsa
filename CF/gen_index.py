@@ -45,6 +45,34 @@ def section_title(relative: Path) -> str:
     return " / ".join(NAMES.get(part, part) for part in relative.parts)
 
 
+def update_readme(counts: list[tuple[str, int]], total_solved: int, total_reattempt: int) -> None:
+    readme = CF.parent / "README.md"
+    if not readme.is_file():
+        return
+    start_tag = "<!-- CF_STATS:START -->"
+    end_tag = "<!-- CF_STATS:END -->"
+    text = readme.read_text(errors="replace")
+    if start_tag not in text or end_tag not in text:
+        return
+
+    rows = [
+        "| Section | Count |",
+        "|---|---|",
+        *(f"| {name} | {count} |" for name, count in counts),
+        f"| **Total (solved)** | **{total_solved}** |",
+        f"| **Reattempt** | **{total_reattempt}** |",
+    ]
+    block = f"{start_tag}\n" + "\n".join(rows) + f"\n{end_tag}"
+    updated = re.sub(
+        rf"{re.escape(start_tag)}.*?{re.escape(end_tag)}",
+        block,
+        text,
+        flags=re.DOTALL,
+    )
+    readme.write_text(updated)
+    print("[index] updated README.md")
+
+
 def main() -> None:
     lines = [
         "# CF Problem Index",
@@ -52,6 +80,9 @@ def main() -> None:
         "Generated from each file's `@METADATA` block. `—` means the field is missing.",
         "",
     ]
+    counts: list[tuple[str, int]] = []
+    total_solved = 0
+    total_reattempt = 0
 
     for section in SECTIONS:
         base = CF / section
@@ -64,7 +95,13 @@ def main() -> None:
 
         for relative in sorted(groups, key=path_key):
             files = sorted(groups[relative], key=sort_key)
-            lines.append(f"## {section_title(relative)} ({len(files)})")
+            title = section_title(relative)
+            counts.append((title, len(files)))
+            if section == "reattempt":
+                total_reattempt += len(files)
+            else:
+                total_solved += len(files)
+            lines.append(f"## {title} ({len(files)})")
             lines.append("")
             lines.append("| Problem | Type | Pattern | Date | File |")
             lines.append("|---|---|---|---|---|")
@@ -85,6 +122,7 @@ def main() -> None:
 
     (CF / "INDEX.md").write_text("\n".join(lines))
     print("[index] updated CF/INDEX.md")
+    update_readme(counts, total_solved, total_reattempt)
 
 
 if __name__ == "__main__":
