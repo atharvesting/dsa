@@ -5,7 +5,7 @@ Problem: 2304C - Minimum Difference
 Link: https://codeforces.com/contest/2304/problem/C
 Source: CF
 Pattern: Constructive Algorithms, Math
-Type: Contest
+Type: Practice
 */
 #pragma once
 #include <bits/stdc++.h>

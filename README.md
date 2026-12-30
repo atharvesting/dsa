@@ -25,10 +25,10 @@ Competitive programming solutions (Codeforces, LeetCode) and C implementations o
 |---|---|
 | CP-31 / 900 | 4 |
 | CP-31 / 800 | 28 |
-| Contest | 13 |
-| Practice | 5 |
+| Contest | 18 |
+| Practice | 6 |
 | Reattempt | 10 |
-| **Total (solved)** | **50** |
+| **Total (solved)** | **56** |
 | **Reattempt** | **10** |
 <!-- CF_STATS:END -->
 
@@ -56,7 +56,7 @@ Unsolved or incomplete attempts go into `CF/reattempt/`.
 
 1. Set the active problem header in `active.hpp`:
    ```cpp
-   #include "CF/contest/2304C_minimum_difference.hpp"
+   #include "CF/practice/2304C_minimum_difference.hpp"
    ```
 2. Put sample input in `in.txt`.
 3. Build and run (also regenerates `CF/INDEX.md` and updates the CF stats in this README):

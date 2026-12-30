@@ -11,18 +11,18 @@ Type: CP-31/Practice/Contest
 #include <bits/stdc++.h>
 
 #define all(x) x.begin(), x.end()
+#define int long long
 
 using namespace std;
-using ll = long long int;
 
-inline ll nxt() {
-    ll x;
+inline int nxt() {
+    int x;
     cin >> x;
     return x;
 }
 
 inline void solve() {
-    ll n{0};
+    int n{0};
     n = nxt();
 }
 

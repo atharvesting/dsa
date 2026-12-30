@@ -42,7 +42,7 @@
 | [1901A - Line Trip](https://codeforces.com/problemset/problem/1901/A) | Greedy, Math | 12-10-2026 | [1901A_line_trip.hpp](cp-31/800/1901A_line_trip.hpp) |
 | [1903A - Halloumi Boxes](https://codeforces.com/problemset/problem/1903/A) | Brute Force, Greedy | 11-10-2026 | [1903A_halloumi_boxes.hpp](cp-31/800/1903A_halloumi_boxes.hpp) |
 
-## Contest (13)
+## Contest (18)
 
 | Problem | Pattern | Date | Solution File |
 |---|---|---|---|
@@ -58,9 +58,14 @@
 | [2295B - Banana Boxes](https://codeforces.com/contest/2295/problem/B) | Implementation, Math, Sortings | 11-12-2026 | [2295B_banana_boxes.hpp](contest/2295B_banana_boxes.hpp) |
 | [2304A - Tired Knights](https://codeforces.com/contest/2304/problem/A) | Greedy, Implementation | 22-12-2026 | [2304A_tired_knights.hpp](contest/2304A_tired_knights.hpp) |
 | [2304B - The Last Piece](https://codeforces.com/contest/2304/problem/B) | Greedy, Math, Strings | 22-12-2026 | [2304B_the_last_piece.hpp](contest/2304B_the_last_piece.hpp) |
-| [2304C - Minimum Difference](https://codeforces.com/contest/2304/problem/C) | Constructive Algorithms, Math | 23-12-2026 | [2304C_minimum_difference.hpp](contest/2304C_minimum_difference.hpp) |
+| 2305A | — | — | [2305A.hpp](contest/2305A.hpp) |
+| 2305B | — | — | [2305B.hpp](contest/2305B.hpp) |
+| 2305C | — | — | [2305C.hpp](contest/2305C.hpp) |
+| 2306A | — | — | [2306A.hpp](contest/2306A.hpp) |
+| 2306B | — | — | [2306B.hpp](contest/2306B.hpp) |
+| 2306C | — | — | [2306C.hpp](contest/2306C.hpp) |
 
-## Practice (5)
+## Practice (6)
 
 | Problem | Pattern | Date | Solution File |
 |---|---|---|---|
@@ -69,6 +74,7 @@
 | [158A - Next Round](https://codeforces.com/problemset/problem/158/A) | Implementation | 11-10-2026 | [158A_next_round.hpp](practice/158A_next_round.hpp) |
 | [231A - Team](https://codeforces.com/problemset/problem/231/A) | Greedy, Brute Force | 10-10-2026 | [231A_team.hpp](practice/231A_team.hpp) |
 | [282A - Bit++](https://codeforces.com/problemset/problem/282/A) | Implementation | 10-10-2026 | [282A_bpp.hpp](practice/282A_bpp.hpp) |
+| [2304C - Minimum Difference](https://codeforces.com/contest/2304/problem/C) | Constructive Algorithms, Math | 23-12-2026 | [2304C_minimum_difference.hpp](practice/2304C_minimum_difference.hpp) |
 
 ## Reattempt (10)
 
