@@ -25,11 +25,11 @@ Competitive programming solutions (Codeforces, LeetCode) and C implementations o
 |---|---|
 | CP-31 / 900 | 4 |
 | CP-31 / 800 | 28 |
-| Contest | 18 |
+| Contest | 16 |
 | Practice | 6 |
-| Reattempt | 10 |
-| **Total (solved)** | **56** |
-| **Reattempt** | **10** |
+| Reattempt | 12 |
+| **Total (solved)** | **54** |
+| **Reattempt** | **12** |
 <!-- CF_STATS:END -->
 
 Full table with links, patterns, and dates: [CF/INDEX.md](CF/INDEX.md).

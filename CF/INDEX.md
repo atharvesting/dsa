@@ -42,7 +42,7 @@
 | [1901A - Line Trip](https://codeforces.com/problemset/problem/1901/A) | Greedy, Math | 12-10-2026 | [1901A_line_trip.hpp](cp-31/800/1901A_line_trip.hpp) |
 | [1903A - Halloumi Boxes](https://codeforces.com/problemset/problem/1903/A) | Brute Force, Greedy | 11-10-2026 | [1903A_halloumi_boxes.hpp](cp-31/800/1903A_halloumi_boxes.hpp) |
 
-## Contest (18)
+## Contest (16)
 
 | Problem | Pattern | Date | Solution File |
 |---|---|---|---|
@@ -56,14 +56,12 @@
 | [2294B - Koshary II](https://codeforces.com/contest/2294/problem/B) | Constructive Algorithms, Math | 05-12-2026 | [2294B_koshary_II.hpp](contest/2294B_koshary_II.hpp) |
 | [2295A - Keys and Lockers](https://codeforces.com/contest/2295/problem/A) | Implementation, Math | 11-12-2026 | [2295A_keys_and_lockers.hpp](contest/2295A_keys_and_lockers.hpp) |
 | [2295B - Banana Boxes](https://codeforces.com/contest/2295/problem/B) | Implementation, Math, Sortings | 11-12-2026 | [2295B_banana_boxes.hpp](contest/2295B_banana_boxes.hpp) |
+| [2301A - Deletion Game](https://codeforces.com/contest/2301/problem/A) | 2-SAT, Brute Force, Greedy, Sortings | 29-12-2026 | [2301A_deletion_game.hpp](contest/2301A_deletion_game.hpp) |
+| [2301B - Eating Contest](https://codeforces.com/contest/2301/problem/B) | Games | 29-12-2026 | [2301B_eating_contest.hpp](contest/2301B_eating_contest.hpp) |
 | [2304A - Tired Knights](https://codeforces.com/contest/2304/problem/A) | Greedy, Implementation | 22-12-2026 | [2304A_tired_knights.hpp](contest/2304A_tired_knights.hpp) |
 | [2304B - The Last Piece](https://codeforces.com/contest/2304/problem/B) | Greedy, Math, Strings | 22-12-2026 | [2304B_the_last_piece.hpp](contest/2304B_the_last_piece.hpp) |
-| 2305A | — | — | [2305A.hpp](contest/2305A.hpp) |
-| 2305B | — | — | [2305B.hpp](contest/2305B.hpp) |
-| 2305C | — | — | [2305C.hpp](contest/2305C.hpp) |
-| 2306A | — | — | [2306A.hpp](contest/2306A.hpp) |
-| 2306B | — | — | [2306B.hpp](contest/2306B.hpp) |
-| 2306C | — | — | [2306C.hpp](contest/2306C.hpp) |
+| [2305A - Quiet-Hour Alarm](https://codeforces.com/contest/2305/problem/A) | Brute Force, Implementation | 24-12-2026 | [2305A_quiet_hour_alarm.hpp](contest/2305A_quiet_hour_alarm.hpp) |
+| [2305B - Stable Wall](https://codeforces.com/contest/2305/problem/B) | Bitmasks, Brute Force, Greedy, Implementation, Sortings | 24-12-2026 | [2305B_stable_wall.hpp](contest/2305B_stable_wall.hpp) |
 
 ## Practice (6)
 
@@ -76,17 +74,19 @@
 | [282A - Bit++](https://codeforces.com/problemset/problem/282/A) | Implementation | 10-10-2026 | [282A_bpp.hpp](practice/282A_bpp.hpp) |
 | [2304C - Minimum Difference](https://codeforces.com/contest/2304/problem/C) | Constructive Algorithms, Math | 23-12-2026 | [2304C_minimum_difference.hpp](practice/2304C_minimum_difference.hpp) |
 
-## Reattempt (10)
+## Reattempt (12)
 
 | Problem | Pattern | Date | Solution File |
 |---|---|---|---|
 | [1789A - Serval and Mocha's Array](https://codeforces.com/problemset/problem/1789/A) | Brute Force, Math, Number Theory | 06-11-2026 | [1789A_serval_and_mochas_array.hpp](reattempt/1789A_serval_and_mochas_array.hpp) |
 | [1845A - Forbidden Integer](https://codeforces.com/problemset/problem/1845/A) | Constructive Algorithms, Implementation, Math, Number Theory | 25-10-2026 | [1845A_forbidden_integer.hpp](reattempt/1845A_forbidden_integer.hpp) |
-| 1855B_longest_divisors_interval | — | — | [1855B_longest_divisors_interval.hpp](reattempt/1855B_longest_divisors_interval.hpp) |
-| 1869A_make_it_zero | — | — | [1869A_make_it_zero.hpp](reattempt/1869A_make_it_zero.hpp) |
+| [1855B - Longest Divisors Interval](https://codeforces.com/problemset/problem/1855/B) | Brute Force, Combinatorics, Greedy, Math, Number Theory | 06-12-2026 | [1855B_longest_divisors_interval.hpp](reattempt/1855B_longest_divisors_interval.hpp) |
+| [1869A - Make It Zero](https://codeforces.com/problemset/problem/1869/A) | Constructive Algorithms | 13-11-2026 | [1869A_make_it_zero.hpp](reattempt/1869A_make_it_zero.hpp) |
 | [1890A - Doremy's Paint 3](https://codeforces.com/problemset/problem/1890/A) | Constructive Algorithms | 18-10-2026 | [1890A_doremys_paint_3.hpp](reattempt/1890A_doremys_paint_3.hpp) |
 | [2276C - Subarrays](https://codeforces.com/contest/2276/problem/C) | Math, Number Theory | 14-10-2026 | [2276C_subarrays.hpp](reattempt/2276C_subarrays.hpp) |
-| 2287A | — | — | [2287A.hpp](reattempt/2287A.hpp) |
-| 2290C_books_on_a_shelf | — | — | [2290C_books_on_a_shelf.hpp](reattempt/2290C_books_on_a_shelf.hpp) |
-| 2295C | — | — | [2295C.hpp](reattempt/2295C.hpp) |
+| [2288A - Youmu Konpaku and the Duel](https://codeforces.com/contest/2288/problem/A) | Brute Force, Math | 21-11-2026 | [2288A_youmu_konpaku_and_the_duel.hpp](reattempt/2288A_youmu_konpaku_and_the_duel.hpp) |
+| [2290C - Books on a Shelf](https://codeforces.com/contest/2290/problem/C) | Constructive Algorithms, Greedy, Sortings | 12-11-2026 | [2290C_books_on_a_shelf.hpp](reattempt/2290C_books_on_a_shelf.hpp) |
+| [2295C - Tedious Problem](https://codeforces.com/contest/2295/problem/C) | DP, Greedy | 11-12-2026 | [2295C.hpp](reattempt/2295C.hpp) |
+| [2301C - Learning Bitwise Operations](https://codeforces.com/contest/2301/problem/C) | Binary Search, Bitmasks, Divide and Conquer | 29-12-2026 | [2301C_learning_bitwise_operations.hpp](reattempt/2301C_learning_bitwise_operations.hpp) |
+| [2305C - Who Clapped?](https://codeforces.com/contest/2305/problem/C) | Constructive Algorithms, Greedy, Implementation, Math | 24-12-2026 | [2305C_who_clapped.hpp](reattempt/2305C_who_clapped.hpp) |
 | C1130A | Greedy, Strings | 01-11-2026 | [C1130A.hpp](reattempt/C1130A.hpp) |
