@@ -5,7 +5,7 @@ Problem: 2276C - Subarrays
 Link: https://codeforces.com/contest/2276/problem/C
 Source: CF
 Pattern: Math, Number Theory
-Type: Contest
+Type: Practice
 
 First iter: Failed
 Second iter: TLE

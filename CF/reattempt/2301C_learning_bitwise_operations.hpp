@@ -5,7 +5,7 @@ Problem: 2301C - Learning Bitwise Operations
 Link: https://codeforces.com/contest/2301/problem/C
 Source: CF
 Pattern: Binary Search, Bitmasks, Divide and Conquer
-Type: Contest
+Type: Practice
 */
 #pragma once
 #include <bits/stdc++.h>

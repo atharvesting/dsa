@@ -21,3 +21,4 @@ if [ -f in.txt ]; then
 else
   ./"$DIR"/cp_main "$@"
 fi
+./submit.sh

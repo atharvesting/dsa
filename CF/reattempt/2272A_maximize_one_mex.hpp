@@ -1,11 +1,11 @@
 /*
 @METADATA
 Date: 2026-11-01
-Problem: C1130A
-Link: 
-Source: Contest
-Pattern: Greedy, Strings
-Type: Contest
+Problem: 2272A - Maximize One MEX
+Link: https://codeforces.com/contest/2272/problem/A
+Source: CF
+Pattern: Brute Force, Constructive Algorithms, Greedy
+Type: Practice
 */
 #pragma once
 #include <bits/stdc++.h>

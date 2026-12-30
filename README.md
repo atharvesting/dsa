@@ -50,7 +50,7 @@ Type: <CP-31|Contest|Practice>
 */
 ```
 
-Unsolved or incomplete attempts go into `CF/reattempt/`.
+Unsolved or incomplete attempts go into `CF/reattempt/`. Contest attempts without an accepted submission during the contest use `Type: Practice`.
 
 ## Usage
 
@@ -70,6 +70,14 @@ To refresh indexes without building:
 ```bash
 python3 CF/gen_index.py
 ```
+
+To prepare the current problem for submission:
+
+```bash
+./submit.sh
+```
+
+This reads the problem path from `active.hpp`, strips the `@METADATA` block and `#pragma once`, converts `inline void solution()` to `int main()`, removes `inline` from `solve()`, syntax-checks the result, writes `build/submission.cpp`, and copies it to the clipboard when a clipboard tool is available.
 
 ## DSA & ALGO Files
 

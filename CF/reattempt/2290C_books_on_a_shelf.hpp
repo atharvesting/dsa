@@ -5,7 +5,7 @@ Problem: 2290C - Books on a Shelf
 Link: https://codeforces.com/contest/2290/problem/C
 Source: CF
 Pattern: Constructive Algorithms, Greedy, Sortings
-Type: Contest
+Type: Practice
 */
 #pragma once
 #include <algorithm>

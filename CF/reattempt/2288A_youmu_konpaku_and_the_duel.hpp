@@ -5,7 +5,7 @@ Problem: 2288A - Youmu Konpaku and the Duel
 Link: https://codeforces.com/contest/2288/problem/A
 Source: CF
 Pattern: Brute Force, Math
-Type: Contest
+Type: Practice
 */
 #pragma once
 #include <bits/stdc++.h>

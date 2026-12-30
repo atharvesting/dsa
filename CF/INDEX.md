@@ -83,10 +83,10 @@
 | [1855B - Longest Divisors Interval](https://codeforces.com/problemset/problem/1855/B) | Brute Force, Combinatorics, Greedy, Math, Number Theory | 06-12-2026 | [1855B_longest_divisors_interval.hpp](reattempt/1855B_longest_divisors_interval.hpp) |
 | [1869A - Make It Zero](https://codeforces.com/problemset/problem/1869/A) | Constructive Algorithms | 13-11-2026 | [1869A_make_it_zero.hpp](reattempt/1869A_make_it_zero.hpp) |
 | [1890A - Doremy's Paint 3](https://codeforces.com/problemset/problem/1890/A) | Constructive Algorithms | 18-10-2026 | [1890A_doremys_paint_3.hpp](reattempt/1890A_doremys_paint_3.hpp) |
+| [2272A - Maximize One MEX](https://codeforces.com/contest/2272/problem/A) | Brute Force, Constructive Algorithms, Greedy | 01-11-2026 | [2272A_maximize_one_mex.hpp](reattempt/2272A_maximize_one_mex.hpp) |
 | [2276C - Subarrays](https://codeforces.com/contest/2276/problem/C) | Math, Number Theory | 14-10-2026 | [2276C_subarrays.hpp](reattempt/2276C_subarrays.hpp) |
 | [2288A - Youmu Konpaku and the Duel](https://codeforces.com/contest/2288/problem/A) | Brute Force, Math | 21-11-2026 | [2288A_youmu_konpaku_and_the_duel.hpp](reattempt/2288A_youmu_konpaku_and_the_duel.hpp) |
 | [2290C - Books on a Shelf](https://codeforces.com/contest/2290/problem/C) | Constructive Algorithms, Greedy, Sortings | 12-11-2026 | [2290C_books_on_a_shelf.hpp](reattempt/2290C_books_on_a_shelf.hpp) |
-| [2295C - Tedious Problem](https://codeforces.com/contest/2295/problem/C) | DP, Greedy | 11-12-2026 | [2295C.hpp](reattempt/2295C.hpp) |
+| [2295C - Tedious Problem](https://codeforces.com/contest/2295/problem/C) | DP, Greedy | 11-12-2026 | [2295C_tedious_problem.hpp](reattempt/2295C_tedious_problem.hpp) |
 | [2301C - Learning Bitwise Operations](https://codeforces.com/contest/2301/problem/C) | Binary Search, Bitmasks, Divide and Conquer | 29-12-2026 | [2301C_learning_bitwise_operations.hpp](reattempt/2301C_learning_bitwise_operations.hpp) |
 | [2305C - Who Clapped?](https://codeforces.com/contest/2305/problem/C) | Constructive Algorithms, Greedy, Implementation, Math | 24-12-2026 | [2305C_who_clapped.hpp](reattempt/2305C_who_clapped.hpp) |
-| C1130A | Greedy, Strings | 01-11-2026 | [C1130A.hpp](reattempt/C1130A.hpp) |

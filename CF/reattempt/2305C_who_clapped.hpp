@@ -5,7 +5,7 @@ Problem: 2305C - Who Clapped?
 Link: https://codeforces.com/contest/2305/problem/C
 Source: CF
 Pattern: Constructive Algorithms, Greedy, Implementation, Math
-Type: Contest
+Type: Practice
 */
 #pragma once
 #include <bits/stdc++.h>

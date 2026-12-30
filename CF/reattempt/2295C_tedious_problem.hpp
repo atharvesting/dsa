@@ -5,7 +5,7 @@ Problem: 2295C - Tedious Problem
 Link: https://codeforces.com/contest/2295/problem/C
 Source: CF
 Pattern: DP, Greedy
-Type: Contest
+Type: Practice
 */
 #pragma once
 #include <bits/stdc++.h>
