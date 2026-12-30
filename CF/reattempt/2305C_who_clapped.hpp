@@ -1,11 +1,11 @@
 /*
 @METADATA
-Date:
-Problem:
-Link:
+Date: 2026-12-24
+Problem: 2305C - Who Clapped?
+Link: https://codeforces.com/contest/2305/problem/C
 Source: CF
-Pattern:
-Type: CP-31/Practice/Contest
+Pattern: Constructive Algorithms, Greedy, Implementation, Math
+Type: Contest
 */
 #pragma once
 #include <bits/stdc++.h>

@@ -1,11 +1,11 @@
 /*
 @METADATA
-Date:
-Problem:
-Link:
+Date: 2026-12-24
+Problem: 2305B - Stable Wall
+Link: https://codeforces.com/contest/2305/problem/B
 Source: CF
-Pattern:
-Type: CP-31/Practice/Contest
+Pattern: Bitmasks, Brute Force, Greedy, Implementation, Sortings
+Type: Contest
 */
 #pragma once
 #include <bits/stdc++.h>
