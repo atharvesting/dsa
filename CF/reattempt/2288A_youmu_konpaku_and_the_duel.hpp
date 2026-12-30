@@ -1,11 +1,11 @@
 /*
 @METADATA
-Date:
-Problem:
-Link:
+Date: 2026-11-21
+Problem: 2288A - Youmu Konpaku and the Duel
+Link: https://codeforces.com/contest/2288/problem/A
 Source: CF
-Pattern:
-Type: CP-31/Practice/Contest
+Pattern: Brute Force, Math
+Type: Contest
 */
 #pragma once
 #include <bits/stdc++.h>
