@@ -1,11 +1,11 @@
 /*
 @METADATA
-Date:
-Problem:
-Link:
+Date: 2026-12-29
+Problem: 2301B - Eating Contest
+Link: https://codeforces.com/contest/2301/problem/B
 Source: CF
-Pattern:
-Type: CP-31/Practice/Contest
+Pattern: Games
+Type: Contest
 */
 #pragma once
 #include <bits/stdc++.h>

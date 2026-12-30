@@ -1,11 +1,11 @@
 /*
 @METADATA
-Date:
-Problem:
-Link:
+Date: 2026-12-29
+Problem: 2301C - Learning Bitwise Operations
+Link: https://codeforces.com/contest/2301/problem/C
 Source: CF
-Pattern:
-Type: CP-31/Practice/Contest
+Pattern: Binary Search, Bitmasks, Divide and Conquer
+Type: Contest
 */
 #pragma once
 #include <bits/stdc++.h>

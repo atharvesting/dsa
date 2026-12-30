@@ -1,11 +1,11 @@
 /*
 @METADATA
-Date:
-Problem:
-Link:
+Date: 2026-12-29
+Problem: 2301A - Deletion Game
+Link: https://codeforces.com/contest/2301/problem/A
 Source: CF
-Pattern:
-Type: CP-31/Practice/Contest
+Pattern: 2-SAT, Brute Force, Greedy, Sortings
+Type: Contest
 */
 #pragma once
 #include <bits/stdc++.h>
