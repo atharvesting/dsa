@@ -1,11 +1,11 @@
 /*
 @METADATA
-Date:
-Problem:
-Link:
+Date: 2026-12-06
+Problem: 1855B - Longest Divisors Interval
+Link: https://codeforces.com/problemset/problem/1855/B
 Source: CF
-Pattern:
-Type: CP-31/Practice/Contest
+Pattern: Brute Force, Combinatorics, Greedy, Math, Number Theory
+Type: CP-31
 */
 #pragma once
 #include <bits/stdc++.h>

@@ -1,11 +1,11 @@
 /*
 @METADATA
-Date: 
-Problem:
-Link:
+Date: 2026-11-13
+Problem: 1869A - Make It Zero
+Link: https://codeforces.com/problemset/problem/1869/A
 Source: CF
-Pattern:
-Type: CP-31/Practice/Contest
+Pattern: Constructive Algorithms
+Type: CP-31
 */
 #pragma once
 #include <bits/stdc++.h>

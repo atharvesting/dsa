@@ -1,11 +1,11 @@
 /*
 @METADATA
-Date:
-Problem:
-Link:
+Date: 2026-11-12
+Problem: 2290C - Books on a Shelf
+Link: https://codeforces.com/contest/2290/problem/C
 Source: CF
-Pattern:
-Type: CP-31/Practice/Contest
+Pattern: Constructive Algorithms, Greedy, Sortings
+Type: Contest
 */
 #pragma once
 #include <algorithm>
